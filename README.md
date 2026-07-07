@@ -1,1 +1,1 @@
-Introdução sobre os comandos do Git
+Introdução sobre os comandos do Git, vamos para outra parte
